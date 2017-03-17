@@ -9,4 +9,5 @@ All the user requires is an installation of QGis, the OrfeoToolbox, and the REM_
 # User Guide and example
 Follow the instructions 
 
+# Funding
 SATEX has been supported by EU-Funded project SIBYL
