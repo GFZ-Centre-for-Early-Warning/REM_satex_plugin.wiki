@@ -6,6 +6,7 @@ Open the file demo.qgs in your QGis installation. You will find a project with t
 * Landsat8_B4
 * Landsat8_B3
 * Landsat8_B2
+
 This is an example for Cologne using a Landsat 8 scene from 2015. Since usually a single band of a Landsat 8 scene has 100MB in size they have been spatially cropped to a total size of about 10MB. You can find the individual bands
 in a subdirectory called satellite_images in form of three raster files with the file extension *.TIF corresponding to the spectral bands red, green and blue.
 If you copied the code directory of SatEx to your QGIS plugin directory the SatEx Plugin should have been loaded
